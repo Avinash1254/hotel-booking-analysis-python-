@@ -2,7 +2,7 @@ Hotel Booking Data Analysis | Python (Pandas, NumPy, Matplotlib, Seaborn)
 Performed end-to-end data analysis on a hotel booking dataset to understand customer behavior and cancellation patterns. Executed complete data cleaning, data preprocessing, and feature engineering using Python libraries. Conducted detailed exploratory data analysis (EDA) supported by visualizations such as bar charts,piechart, barcharts, and trends to uncover insights on booking patterns, seasonality, cancellation rates, lead time behavior, and customer segments. Delivered actionable insights useful for improving hotel revenue management and reducing cancellations.
 
 
-# 🏨 Hotel Booking Data Analysis (Python Project)
+#  Hotel Booking Data Analysis (Python Project)
 
 This project focuses on analyzing a hotel booking dataset using **Python**.  
 The goal is to understand booking behavior, cancellation trends, and factors affecting hotel performance.  
@@ -10,7 +10,7 @@ The project includes **data cleaning, preprocessing, EDA, and visualization** us
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Hotel booking data contains a variety of information such as customer type, booking dates, cancellation status, pricing, and stay details.  
 This project explores the dataset to answer key business questions, uncover patterns, and identify factors influencing cancellations.
@@ -62,7 +62,7 @@ Performed detailed EDA to uncover key insights:
 - ADR (Average Daily Rate) analysis  
 - Correlation heatmap of numerical features  
 
-### 4️⃣ Data Visualization
+### Data Visualization
 Used **Matplotlib and Seaborn** to create meaningful plots:
 - Countplots (hotel vs cancellation)  
 - Line charts (monthly booking trends)  
@@ -72,7 +72,7 @@ Used **Matplotlib and Seaborn** to create meaningful plots:
 
 ---
 
-## 🔍 Key Insights from the Analysis
+##  Key Insights from the Analysis
 
 - City Hotel has **higher cancellation rates** than Resort Hotel.  
 - Longer **lead times strongly increase the chance of cancellation**.  
@@ -83,5 +83,5 @@ Used **Matplotlib and Seaborn** to create meaningful plots:
 
 ---
 
-## 📁 Repository Structure
+
 
