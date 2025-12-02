@@ -25,7 +25,7 @@ No SQL or Power BI was used in this version — everything is done **purely in P
 
 ---
 
-## 🛠️ Technologies & Libraries Used
+## Technologies & Libraries Used
 
 - **Python**
 - **Pandas** – data cleaning & manipulation  
@@ -36,23 +36,23 @@ No SQL or Power BI was used in this version — everything is done **purely in P
 
 ---
 
-## 📂 Project Workflow
 
-### 1️⃣ Data Cleaning
+
+### 1️ Data Cleaning
 - Removed duplicates  
 - Handled missing values  
 - Cleaned inconsistent or invalid entries  
 - Converted data types (dates, categories, numeric formats)  
 - Normalized columns for easier analysis  
 
-### 2️⃣ Data Preprocessing
+### 2️ Data Preprocessing
 - Feature engineering (e.g., total_stay_days)  
 - Grouping hotel types  
 - Encoding categorical values for analysis  
 - Creating new columns based on booking patterns  
 - Filtering invalid data  
 
-### 3️⃣ Exploratory Data Analysis (EDA)
+### 3️ Exploratory Data Analysis (EDA)
 Performed detailed EDA to uncover key insights:
 - Booking distribution across hotel types  
 - Cancellation rates  
